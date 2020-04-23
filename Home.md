@@ -2,7 +2,7 @@
 
 Zoom Guide
 
-Remote Practices Guide
+How to Run a Remote Studio
 
 TA Training Slides
 
